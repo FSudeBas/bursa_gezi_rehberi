@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1087342574866",
+    "project_id": "bursa-gezi-rehberi-1b1a5",
+    "storage_bucket": "bursa-gezi-rehberi-1b1a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087342574866:android:20230e4320cfe7adbac7cb",
+        "android_client_info": {
+          "package_name": "com.example.bursa_gezi_rehberi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqJ3N6h1Yi1vFopI_wjgoTPzEqLqdmfw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
